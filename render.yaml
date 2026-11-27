@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: token-counter-api
+    runtime: node
+    rootDir: anthropic-token-counter
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGIN
+        sync: false
